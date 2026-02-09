@@ -4,29 +4,37 @@ Help to sell beats
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Your Producer Name | Beats & Riddims</title>
+  <title>BUBBABEATS | Beats & Riddims</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Basic security headers (limited but helpful) -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="Referrer-Policy" content="no-referrer">
 
   <style>
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: #0f0f0f;
-      color: #fff;
+      background: #0b0b0b;
+      color: #ffffff;
     }
 
     header {
       background: #111;
-      padding: 20px;
+      padding: 25px;
       text-align: center;
+      border-bottom: 1px solid #222;
     }
 
     header h1 {
       margin: 0;
-      font-size: 28px;
+      font-size: 30px;
+      letter-spacing: 2px;
     }
 
     header p {
+      margin-top: 8px;
       color: #aaa;
     }
 
@@ -39,8 +47,8 @@ Help to sell beats
     .beat {
       background: #1a1a1a;
       padding: 20px;
-      margin-bottom: 20px;
-      border-radius: 8px;
+      margin-bottom: 25px;
+      border-radius: 10px;
     }
 
     .beat h2 {
@@ -49,20 +57,36 @@ Help to sell beats
 
     audio {
       width: 100%;
-      margin: 10px 0;
+      margin: 12px 0;
     }
 
     .price {
       font-size: 18px;
       margin: 10px 0;
       color: #00ff99;
+      font-weight: bold;
+    }
+
+    button {
+      background: #00ff99;
+      color: #000;
+      border: none;
+      padding: 12px 18px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    button:hover {
+      opacity: 0.85;
     }
 
     footer {
       text-align: center;
-      padding: 20px;
+      padding: 25px;
       color: #666;
       font-size: 14px;
+      border-top: 1px solid #222;
     }
   </style>
 </head>
@@ -70,7 +94,7 @@ Help to sell beats
 <body>
 
 <header>
-  <h1>bubba beats</h1>
+  <h1>BUBBABEATS</h1>
   <p>Buy Beats & Riddims • Dancehall • Afro • Trap</p>
 </header>
 
@@ -78,7 +102,8 @@ Help to sell beats
 
   <!-- BEAT 1 -->
   <div class="beat">
-    <h2>Beat Name 1</h2>
+    <h2>Riddim Name 1</h2>
+
     <audio controls>
       <source src="beat1.mp3" type="audio/mpeg">
       Your browser does not support audio.
@@ -86,7 +111,6 @@ Help to sell beats
 
     <p class="price">$20 USD</p>
 
-    <!-- PAYPAL BUTTON -->
     <form action="https://www.paypal.com/paypalme/YOURPAYPALUSERNAME/20" method="get" target="_blank">
       <button type="submit">Buy Now (PayPal)</button>
     </form>
@@ -94,14 +118,15 @@ Help to sell beats
 
   <!-- BEAT 2 -->
   <div class="beat">
-    <h2>Beat Name 2</h2>
+    <h2>Riddim Name 2</h2>
+
     <audio controls>
       <source src="beat2.mp3" type="audio/mpeg">
     </audio>
 
-    <p class="price">$15 USD</p>
+    <p class="price">$30 USD</p>
 
-    <form action="https://www.paypal.com/paypalme/vashseanplays/30" method="get" target="_blank">
+    <form action="https://www.paypal.com/paypalme/YOURPAYPALUSERNAME/30" method="get" target="_blank">
       <button type="submit">Buy Now (PayPal)</button>
     </form>
   </div>
@@ -109,7 +134,7 @@ Help to sell beats
 </div>
 
 <footer>
-  © 2026 YOUR PRODUCER NAME • All Rights Reserved
+  © 2026 BUBBABEATS • All Rights Reserved
 </footer>
 
 </body>
